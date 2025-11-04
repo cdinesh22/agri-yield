@@ -1,0 +1,33 @@
+{
+  "Andhra Pradesh": {
+    "centroid": [15.9129, 79.7400],
+    "districts": {
+      "Alluri Sitarama Raju": [18.1, 82.0],
+      "Anakapalli": [17.68, 83.00],
+      "Anantapur": [14.6819, 77.6006],
+      "Annamayya": [14.25, 78.75],
+      "Bapatla": [15.90, 80.47],
+      "Chittoor": [13.2172, 79.1000],
+      "Dr. B.R. Ambedkar Konaseema": [16.73, 82.05],
+      "East Godavari (Kakinada)": [16.9891, 82.2475],
+      "Eluru": [16.7107, 81.0952],
+      "Guntur": [16.3067, 80.4365],
+      "Kakinada": [17.0000, 82.2700],
+      "Krishna": [16.5730, 80.3570],
+      "Kurnool": [15.8281, 78.0373],
+      "Nandyal": [15.4800, 78.4800],
+      "NTR": [16.5062, 80.6480],
+      "Palnadu": [16.2000, 80.3500],
+      "Parvathipuram Manyam": [18.7900, 83.4300],
+      "Prakasam": [15.5600, 80.0500],
+      "Srikakulam": [18.2969, 83.8967],
+      "Sri Potti Sriramulu Nellore": [14.4426, 79.9865],
+      "Sri Sathya Sai": [14.8000, 77.8000],
+      "Tirupati": [13.6288, 79.4192],
+      "Visakhapatnam": [17.6868, 83.2185],
+      "Vizianagaram": [18.1105, 83.3956],
+      "West Godavari": [16.5435, 81.5232],
+      "YSR Kadapa": [14.4673, 78.8242]
+    }
+  }
+}
